@@ -15,7 +15,7 @@ const displayShow = (data) =>{
     // console.log(button)
     const div = document.createElement("div")
     div.innerHTML = `
-     <button class="btn btn-sm border-blue-600 hover:bg-blue-500 hover:text-white"><img src="assets/fa-book-open.png" alt="">Lesson-${button.level_no}</button>
+     <button onclick="loadCard()" class="btn btn-sm border-blue-600 hover:bg-blue-500 hover:text-white"><img src="assets/fa-book-open.png" alt="">Lesson-${button.level_no}</button>
     `
     btnContainer.appendChild(div)
 
@@ -60,9 +60,5 @@ const displayloadCard = (data) => {
     });
 }
 
-loadCard()
 
-const clickLoadCard = (level) => {
 
-    console.log(level)
-}

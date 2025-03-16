@@ -9,7 +9,7 @@
 </head>
 <body>
    <header>
-    <nav id="navbar-section" class="flex justify-between px-5 py-4 border-b-1 border-gray-300">
+    <nav id="navbar-section" class="flex justify-between px-5 py-4 border-b-1 border-gray-300 ">
         <div class="flex">
             <h1 class="text-2xl font-bold">English</h1>
             <img class="w-8" src="assets/logo.png" alt="">
@@ -55,6 +55,10 @@
         </div>
 
         <div id="card-container" class="grid grid-cols-3 gap-8 bg-slate-100 p-5 mt-10 rounded-lg">
+            <div class="col-span-3 text-center py-20">
+                <h1 class=" text-gray-500">আপনি এখনো কোন Lesson Select করেন ন</h1>
+                <h1 class="text-3xl font-semibold mt-4 ">একটি Lesson Select করুন।</h1>
+            </div>
 
         </div>
     </section>
@@ -63,30 +67,60 @@
         <h1 class="text-3xl font-bold text-center mb-5"><span class="text-blue-500 ">Frequently</span> Asked Questions</h1>
         <div>
             <div>
-                <p class="text-black font-semibold bg-slate-100 p-1 rounded-md">1. How can I start learning English on this website?</p>
-                <p class="text-gray-500 bg-slate-100 rounded-md p-1 ">00</p>
+                <div id="que-1" class="flex justify-between bg-slate-100">
+                    <p  class="text-black font-semibold bg-slate-100 p-1 rounded-md">1. How can I start learning English on this website?</p>
+                    <div class="flex">
+                        <p  id="icn-1" class="text-xl mr-5">+</p>
+                        <p  id="icn-6" class="text-2xl mr-5">-</p>
+                    </div>
+                </div>
+                <p id="answer-1" class="text-gray-500 bg-slate-100  p-1 "> প্রথমে ইংরেজিতে সাধারণ শব্দ ও বাক্যাংশ শিখুন তারপর আপনি ইংরেজিতে বাক্য গঠন করার চেষ্টা করতে পারেন এই ভাবে আপনি এই ওয়েবসাইট এ ইংরেজি শিখতে পারেন</p>
             </div>
             <div class="my-5">
-                <p class="text-black font-semibold bg-slate-100 p-1 rounded-md ">2. Is this website free to use?</p>
-                <p class="text-gray-500 bg-slate-100 rounded-md p-1">00</p>
+                <div id="que-2" class="flex justify-between bg-slate-100">
+                    <p  class="text-black font-semibold  p-1 rounded-md ">2. Is this website free to use?</p>
+                    <div class="flex">
+                        <p  id="icn-2" class="text-xl mr-5">+</p>
+                        <p  id="icn-7" class="text-2xl mr-5">-</p>
+                    </div>
+                </div>
+                <p id="answer-2" class="text-gray-500 bg-slate-100  p-1">Yes You used free</p>
             </div>
             <div>
-                <p class="text-black font-semibold bg-slate-100 p-1 rounded-md">3.  Do I need to create an account?</p>
-                <p class="text-gray-500 bg-slate-100 rounded-md p-1">00</p>
+                <div  id="que-3" class="flex justify-between bg-slate-100">
+                    <p class="text-black font-semibold bg-slate-100 p-1 rounded-md">3.  Do I need to create an account?</p>
+                    <div class="flex">
+                        <p  id="icn-3" class="text-xl mr-5">+</p>
+                        <p  id="icn-8" class="text-2xl mr-5">-</p>
+                    </div>
+                </div>
+                <p id="answer-3" class="text-gray-500 bg-slate-100  p-1"> No need create an account</p>
             </div>
-            <div class="my-5">
-                <p class="text-black font-semibold bg-slate-100 p-1 rounded-md ">4. How can I build my English vocabulary?</p>
-                <p class="text-gray-500 bg-slate-100 rounded-md p-1">00</p>
+            <div id="que-4" class="my-5">
+               <div class="flex justify-between bg-slate-100">
+                <p  class="text-black font-semibold bg-slate-100 p-1 rounded-md ">4. How can I build my English vocabulary?</p>
+                <div class="flex">
+                    <p  id="icn-4" class="text-xl mr-5">+</p>
+                    <p  id="icn-9" class="text-2xl mr-5">-</p>
+                </div>
+               </div>
+                <p id="answer-4" class="text-gray-500 bg-slate-100 rounded-md p-1">প্রতিদিন একটি নতুন শব্দ শিখুন এবং এর অর্থ, উচ্চারণ এবং বাক্য ব্যবহারের সাথে পরিচিত হন। ইংরেজিতে কথা বলার চেষ্টা করুন, বিশেষত যাদের সাথে আপনি নিয়মিত কথা বলেন</p>
             </div>
             <div>
-                <p class="text-black font-semibold bg-slate-100 p-1 rounded-md">5. Do you offer certificates for completed courses?</p>
-                <p class="text-gray-500 bg-slate-100 rounded-md p-1">00</p>
+                <div id="que-5" class="flex justify-between bg-slate-100">
+                    <p  class="text-black font-semibold bg-slate-100 p-1 rounded-md">5. Do you offer certificates for completed courses?</p>
+                    <div class="flex">
+                        <p  id="icn-5" class="text-xl mr-5">+</p>
+                        <p  id="icn-10" class="text-2xl mr-5">-</p>
+                    </div>
+                </div>
+                <p id="answer-5" class="text-gray-500 bg-slate-100  p-1">NO given certificates</p>
             </div>
         </div>
 
     </section>
    </main>
-   <footer id="footer-section" class="mx-24 my-20  flex justify-between border-t-2 border-pink-300 pt-16">
+   <footer id="footer-section" class="mx-24 my-20  flex justify-between border-t-2 border-gray-300 pt-16">
     <div>
         <div class="flex mb-3">
             <h1 class="text-2xl font-bold">English</h1>
@@ -109,5 +143,6 @@
    </footer>
     <script src="script/index.js"></script>
     <script src="script/part-2.js"></script>
+    <script src="script/part-3.js"></script>
 </body>
 </html>
