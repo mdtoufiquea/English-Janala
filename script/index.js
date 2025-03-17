@@ -83,3 +83,5 @@ function allCard(id){
         displayloadCard(data.data)
     })
 }
+
+
