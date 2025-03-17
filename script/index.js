@@ -32,13 +32,6 @@ const displayShow = (data) =>{
 loadButton()
 
 
-
-// function loadCard(){
-//     fetch(`https://openapi.programming-hero.com/api/level/1`)
-//     .then(res => res.json())
-//     .then(cards => displayloadCard(cards.data))
-// }
-
 const displayloadCard = (data) => {
 
     const cardContainer= document.getElementById('card-container')
@@ -90,46 +83,3 @@ function allCard(id){
         displayloadCard(data.data)
     })
 }
-
-// function cardDetails(card){
-
-//     const detailsSection = document.getElementById('details-section');
-
-//    card.forEach(element => {
-//     const div = document.createElement("div");
-//     div.innerHTML = `
-//      <dialog id="my-modal-${element.id}" class="modal">
-//         <div class="modal-box border p-5">
-//             <div class="p-5 border-2 border-blue-400 rounded-xl">
-//                 <h1 class="font-bold text-lg">
-//                     ${element.word} (<i class="fa-solid fa-microphone-lines"></i> :${element.pronunciation})
-//                 </h1>
-//                 <p class="pt-4 font-bold">Meaning</p>
-//                 <p class="font-semibold">${card.meaning}</p>
-//                 <p class="${element.sentence}"></p>
-//                 <p class="pt-5 pb-1 font-bold">সমার্থক শব্দ গুলো
-//                 </p>
-//                 <button class="btn bg-slate-300">${element.synonyms[0]}</button>
-//                 <button class="btn bg-slate-300">${element.synonyms[1]}</button>
-//                 <button class="btn bg-slate-300">${element.synonyms[2]}</button>
-//             </div>
-//             <div class="modal-action">
-//                 <form method="dialog">
-//                     <button class="btn">Close</button>
-//                 </form>
-//             </div>
-//         </div>
-//     </dialog>
-//     `
-//     detailsSection.appendChild(div)
-//    })
-   
-// }
-
-// function cardDetailsShow(id){
-//     const url = `https://openapi.programming-hero.com/api/words/${id}`;
-//     fetch(url)
-//     .then(res => res.json())
-//     .then(data => cardDetails(data.data))
-
-// }
