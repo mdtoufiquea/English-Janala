@@ -49,3 +49,14 @@ document.getElementById('btn-learn').addEventListener('click', function(){
     });
 
 })
+
+
+document.getElementById('loogout').addEventListener('click', function(){
+
+    document.getElementById('navbar-section').style.display="none"
+document.getElementById('learn-section').style.display="none"
+document.getElementById('questions-section').style.display="none"
+ document.getElementById('benner-section').style.display= "block"
+ document.getElementById('benner-section').style.display= "flex"
+document.getElementById('footer-section').style.marginTop = '600px'
+})
